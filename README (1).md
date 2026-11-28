@@ -63,4 +63,4 @@ Se usan las matrices M, C y K del enunciado (soporte — k1,c1 — m1 — k2,c2 
 
 ## Uso de herramientas de IA
 
-Se utilizó Claude (Anthropic) como herramienta de apoyo para: (a) buscar fuentes y casos similares que sirvieran de guía (datos del Renault Logan, valores típicos de un cuarto de vehículo y dimensiones del reductor de velocidad en Colombia); (b) explicar los errores que aparecieron en el código durante las pruebas y qué se había escrito mal; (c) ayudar en la creación de la interfaz gráfica; y (d) preparar borradores del código de las clases del modelo y del solucionador, del informe, del manual y del guion del video. Los resultados numéricos salen de la ejecución del propio código del proyecto.
+Se utilizó Claude (Anthropic) como herramienta de apoyo para: (a) buscar fuentes y casos similares que sirvieran de guía (datos del Renault Logan, valores típicos de un cuarto de vehículo y dimensiones del reductor de velocidad en Colombia); (b) explicar los errores que aparecieron en el código durante las pruebas y qué se había escrito mal; (c) ayudar en la creación de la interfaz gráfica.
